@@ -1,0 +1,8 @@
+{
+  "controlStripTitle": "🤖",
+  "buttons": [
+    { "title": "✅ 1 Yes",    "color": "#2E7D32", "width": 110, "action": { "type": "key", "key": "1" } },
+    { "title": "⏩ 2 Always", "color": "#1565C0", "width": 120, "action": { "type": "key", "key": "2" } },
+    { "title": "✋ 3 No",     "color": "#C62828", "width": 100, "action": { "type": "key", "key": "3" } }
+  ]
+}
